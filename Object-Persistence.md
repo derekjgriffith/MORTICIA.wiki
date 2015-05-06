@@ -1,4 +1,4 @@
-There are issues with using pickle in development.
+There are potential issues with using pickle in development.
 From https://wiki.python.org/moin/UsingPickle:
 Pickles can cause problems if you save a pickle, then update your code and read the pickle in. Attribute added to your __init__ may not be present in the unpickled object; also, if pickle can't find your class and module (e.g., if you renamed the module) you will get errors.
 For this reason, you should be wary of using pickles for long-term storage where the underlying code is not highly stable.
@@ -6,7 +6,8 @@ For this reason, you should be wary of using pickles for long-term storage where
 Another useful article on object persistence:
 http://www.ibm.com/developerworks/library/l-pypers/
 
-Other alternatives
+Other alternatives:
+
 ZOPE : http://old.zope.org/Products/StandaloneZODB/
 
 Pypersist : http://sourceforge.net/projects/pypersyst/
