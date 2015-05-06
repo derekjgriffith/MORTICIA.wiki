@@ -5,3 +5,9 @@ For this reason, you should be wary of using pickles for long-term storage where
 
 Another useful article on object persistence:
 http://www.ibm.com/developerworks/library/l-pypers/
+
+Other alternatives
+ZOPE : http://old.zope.org/Products/StandaloneZODB/
+
+Pypersist : http://sourceforge.net/projects/pypersyst/
+
