@@ -4,7 +4,7 @@
 * Documentation Creation and Standards
 * Unit Testing
 * Database Selection
-* Object Persistence Scheme
+* [Object Persistence]()
 * Include DocTest
 * Team and Task Management
 * Coding Standards
