@@ -10,7 +10,7 @@ http://www.ibm.com/developerworks/library/l-pypers/
 
 Other alternatives:
 
-ZOPE : http://old.zope.org/Products/StandaloneZODB/
+ZODB : http://old.zope.org/Products/StandaloneZODB/
 
 Here is a good IBM article on ZODB : http://www.ibm.com/developerworks/aix/library/au-zodb/
 
